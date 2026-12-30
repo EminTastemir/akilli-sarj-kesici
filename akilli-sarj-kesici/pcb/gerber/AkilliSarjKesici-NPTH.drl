@@ -1,0 +1,15 @@
+M48
+; Akilli Sarj Kesici v2 - NPTH
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+METRIC,TZ
+T1C3.200
+%
+G90
+G05
+T1
+X3.048Y68.072
+X73.152Y68.072
+X3.048Y3.048
+X73.152Y3.048
+M30

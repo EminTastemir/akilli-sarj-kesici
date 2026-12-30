@@ -1,9 +1,12 @@
+![Akıllı Şarj Kesici](images/banner.png)
+
 # Akıllı Şarj Kesici
 
 **Telefonun Li-ion pilini %80'de koruyan, STM32 tabanlı akıllı şarj kesici.**
 
 Cihaz USB adaptör ile telefon arasına takılır. Şarj akımını ve gerilimini ölçer, pil hedef doluluğa (%80 / %90 / %100) ulaşınca bir MOSFET ile şarjı keser. Telefonun gerçek pil yüzdesi Bluetooth ile alınır. Bağlantı yoksa CC/CV şarj eğrisindeki akım düşüşünden doluluk tahmin edilir.
 
+## Gerçek cihaz
 <p align="center">
   <img src="images/cihaz.jpg" width="45%">
   <img src="images/kutu_ici.jpg" width="45%">

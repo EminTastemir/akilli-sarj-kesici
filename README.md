@@ -1,8 +1,10 @@
-![Akıllı Şarj Kesici](akilli-sarj-kesici/images/banner.png)
+![Charge80](akilli-sarj-kesici/images/banner.png)
 
-# Akıllı Şarj Kesici
+# Charge80 – Smart Charge Limiter
 
-**Telefonun Li-ion pilini %80'de koruyan, STM32 tabanlı akıllı şarj kesici.**
+**STM32-based smart charge limiter that stops phone charging at 80% to extend Li-ion battery life.**
+
+*Telefonun Li-ion pilini %80'de koruyan, STM32 tabanlı akıllı şarj kesici.*
 
 Cihaz USB adaptör ile telefon arasına takılır. Şarj akımını ve gerilimini ölçer, pil hedef doluluğa (%80 / %90 / %100) ulaşınca bir MOSFET ile şarjı keser. Telefonun gerçek pil yüzdesi Bluetooth ile alınır. Bağlantı yoksa CC/CV şarj eğrisindeki akım düşüşünden doluluk tahmin edilir.
 
